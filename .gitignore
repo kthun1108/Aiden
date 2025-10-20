@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+venv/
+.env
+.env.*
+*.log
+*.sqlite*
+*.db
+
+# Node/Frontend
+node_modules/
+frontend/node_modules/
+frontend/.next/
+dist/
+build/
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+
+# App data
+uploads/
+vectorstores/
+logs/
+
+# Others
+*:Zone.Identifier
